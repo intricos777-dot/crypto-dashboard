@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -uo pipefail
+REPO="$HOME/Projects/crypto-dashboard"
+LOG="$HOME/.hermes/logs/bde-self-debug.log"
+mkdir -p "$(dirname "$LOG")"
+echo "[$(date '+%Y-%m-%d %H:%M:%S')] self-debug crypto-dashboard start" >> "$LOG"
+echo "=== crypto-dashboard repo state ===" >> "$LOG"
+ls -la "$REPO" >> "$LOG" 2>&1 || true
+echo "=== git status ===" >> "$LOG"
+git -C "$REPO" status --short >> "$LOG" 2>&1 || true
+echo "=== recent commits ===" >> "$LOG"
+git -C "$REPO" log --oneline -3 >> "$LOG" 2>&1 || true
+echo "[$(date '+%Y-%m-%d %H:%M:%S')] self-debug crypto-dashboard end" >> "$LOG"
