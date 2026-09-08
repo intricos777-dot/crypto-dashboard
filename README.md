@@ -86,9 +86,17 @@ The dashboard core functionality is implemented but some modules are incomplete:
 - [ ] Space Edge analytics integration
 - [ ] Production deployment scripts
 
-## 🔒 Security
+## 🔒 Security & Monitoring
 
-This project handles cryptocurrency operations. Security considerations:
+This project handles cryptocurrency operations. Security monitoring required:
+
+**System-level monitoring** (auditd):
+- Key files monitored: `passwd`, `shadow`, `sudoers`, `.gnupg`
+- Crypto directories: `src/lib/`, `src/components/burn/`, wallet paths
+- Script: `/home/sin/bin/attack-monitor.py`
+- Documentation: `~/.hermes/skills/devops/auditd-security-monitoring/`
+
+**Application-level security**:
 - Never commit private keys or wallet credentials
 - Use environment variables for sensitive data
 - Enable 2FA on all exchange/wallet accounts
