@@ -1,32 +1,98 @@
-# React + TypeScript + Vite
+# Crypto Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React + TypeScript dashboard for cryptocurrency monitoring, mining analytics, and trading operations.
 
-Currently, two official plugins are available:
+## ✦ Purpose
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This dashboard provides a unified interface for:
+- **Market Overview**: Real-time crypto market data from CoinCap
+- **Mining Monitor**: Track GPU/CPU mining operations (RVN, LTC, DOGE)
+- **Trading Dashboard**: Order placement and position tracking
+- **Burn Interface**: Proof-of-Burn mining for BURN tokens
 
-## React Compiler
+## 🚀 Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework**: React 19 + Vite
+- **Language**: TypeScript (strict mode)
+- **Styling**: Tailwind CSS + shadcn/ui components
+- **Data Fetching**: TanStack Query (React Query)
+- **State**: React Hooks + Zustand (planned)
 
-## Expanding the Oxlint configuration
+## 📦 Components
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+### Market Dashboard (`src/pages/Dashboard.tsx`)
+- Live asset tracking with 5-minute refresh
+- Portfolio overview with market cap totals
+- Top gainers/losers tracking
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+### Mining Monitor (`src/pages/MiningMonitor.tsx`)
+- Real-time hashrate monitoring
+- Share acceptance tracking
+- Block find notifications
+- GPU/CPU miner control interface
+
+### Trading Interface (`src/components/trading/`)
+- Order placement (market/limit)
+- Position management
+- Balance display
+
+### Burn Mining (`src/components/burn/`)
+- BURN token mining interface
+- Contract deployment helpers
+- Transaction history
+
+## 🛠️ Development
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Lint
+npm run lint
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## 🔧 Configuration
+
+Create `.env` file based on `.env.example`:
+
+```bash
+VITE_COINCAP_API_KEY=your_api_key
+VITE_SPACE_EDGE_API=http://localhost:8000
+```
+
+## ⚙️ Environment Variables
+
+| Variable | Description | Default |
+|----------|-------------|---------|
+| `VITE_COINCAP_API_KEY` | CoinCap API key (optional, public tier works) | public |
+| `VITE_SPACE_EDGE_API` | Space Edge mining analytics API | http://localhost:8000 |
+
+## 📝 Status
+
+**WIP - Work in Progress**
+
+The dashboard core functionality is implemented but some modules are incomplete:
+- [x] Market dashboard with CoinCap integration
+- [x] Mining monitor with log parsing
+- [x] Basic trading components
+- [x] Burn mining interface
+- [ ] Full trading functionality (order execution)
+- [ ] Space Edge analytics integration
+- [ ] Production deployment scripts
+
+## 🔒 Security
+
+This project handles cryptocurrency operations. Security considerations:
+- Never commit private keys or wallet credentials
+- Use environment variables for sensitive data
+- Enable 2FA on all exchange/wallet accounts
+
+## 📄 Licensing
+
+See `LICENSE` and `CREDITS.md` for licensing information.
