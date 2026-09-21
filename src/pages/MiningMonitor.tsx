@@ -69,14 +69,10 @@ export function MiningMonitor() {
 
   const fetchLatestStats = async (): Promise<MiningStats | null> => {
     try {
-      const response = await fetch('http://localhost:4123/agent-message', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ role: 'system', content: 'get_latest', source: 'mining-monitor' })
-      });
+      const response = await fetch('http://localhost:4123/mining-stats');
       if (response.ok) {
         const data = await response.json();
-        return data.stats;
+        return data;
       }
     } catch (error) {
       console.error('Failed to fetch latest stats:', error);
@@ -239,7 +235,7 @@ export function MiningMonitor() {
               </div>
               <div className="p-3 bg-blue-50 dark:bg-blue-900/20 rounded border border-blue-200 dark:border-blue-800">
                 <p className="text-muted-foreground">🎮 Steam game detection...</p>
-                <p className="text-blue-700 dark:text-blue-400">→ Checking nvidia-smi for VRAM > 500MB</p>
+                <p className="text-blue-700 dark:text-blue-400">→ Checking nvidia-smi for VRAM &gt; 500MB</p>
                 <p className="text-blue-700 dark:text-blue-400">→ Auto-stop miners on game launch, restart on exit</p>
               </div>
             </div>
@@ -334,27 +330,27 @@ export function MiningMonitor() {
         <CardContent>
           <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4 text-sm">
             <div className="p-3 bg-muted/50 rounded">
-              <p className="font-medium">RVN GPU Miner (SRBMiner)</p>
-              <p className="text-muted-foreground">Pool: rvn.2miners.com:6060 (SOLO mode)</p>
-              <p className="font-mono text-xs">Wallet: RUbsBDQtLADDEm7s4mipwMgdCH7vTiV77w</p>
-              <p className="text-muted-foreground">Algorithm: kawpow | GPU: RTX 3050 Laptop</p>
+              <p className="font-medium">GPU Miner - SRBMiner (BTC payout)</p>
+              <p className="text-muted-foreground">Pool: autolykos.auto.nicehash.com:9200</p>
+              <p className="font-mono text-xs">Wallet: 33oBrFCtn7SvqULsERymwtwmM8mXSrgcd9.rig1</p>
+              <p className="text-muted-foreground">Algorithm: autolykos2 | GPU: RTX 3050 Laptop</p>
             </div>
             <div className="p-3 bg-muted/50 rounded">
-              <p className="font-medium">RVN GPU Miner (rvn-miner)</p>
-              <p className="text-muted-foreground">Pool: rvn.2miners.com:6060 (SOLO mode)</p>
-              <p className="font-mono text-xs">Wallet: RUbsBDQtLADDEm7s4mipwMgdCH7vTiV77w</p>
-              <p className="text-muted-foreground">Algorithm: kawpow | GPU: RTX 3050 Laptop</p>
+              <p className="font-medium">BTC CPU Solo Miner</p>
+              <p className="text-muted-foreground">Pool: solo.ckpool.org:3333 (SOLO)</p>
+              <p className="font-mono text-xs">Wallet: 33oBrFCtn7SvqULsERymwtwmM8mXSrgcd9</p>
+              <p className="text-muted-foreground">Algorithm: sha256d | Threads: 2</p>
             </div>
             <div className="p-3 bg-muted/50 rounded">
               <p className="font-medium">LTC CPU Miner</p>
-              <p className="text-muted-foreground">Pool: ltc.viabtc.io:3333 (SOLO: solo:wallet)</p>
-              <p className="font-mono text-xs">Wallet: MQ3qudKtDzSmwg7tHUV7JZTXizLYBtzffj</p>
-              <p className="text-muted-foreground">Algorithm: scrypt | Threads: 6</p>
+              <p className="text-muted-foreground">Pool: ltc.viabci.io:3333 (PPLNS)</p>
+              <p className="font-mono text-xs">Wallet: MQ3qudKtDzSmwg7tHUV7JZTXizLYBtzffj.rig1</p>
+              <p className="text-muted-foreground">Algorithm: scrypt | Threads: 4</p>
             </div>
             <div className="p-3 bg-muted/50 rounded">
               <p className="font-medium">DOGE CPU Miner</p>
               <p className="text-muted-foreground">Pool: scrypt.mine.zpool.ca:3433</p>
-              <p className="font-mono text-xs">Wallet: Dai6AHB6D4M152PWjnHNFF8v</p>
+              <p className="font-mono text-xs">Wallet: Dai6AHB6D4M152PWjnHNFF8v.rig1</p>
               <p className="text-muted-foreground">Algorithm: scrypt | Threads: 6</p>
             </div>
           </div>
