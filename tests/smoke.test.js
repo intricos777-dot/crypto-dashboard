@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 import { test } from 'node:test';
 import assert from 'node:assert';
 import { existsSync } from 'node:fs';

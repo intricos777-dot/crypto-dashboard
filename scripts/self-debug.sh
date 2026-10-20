@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 set -uo pipefail
 REPO="$HOME/Projects/crypto-dashboard"
 LOG="$HOME/.hermes/logs/bde-self-debug.log"

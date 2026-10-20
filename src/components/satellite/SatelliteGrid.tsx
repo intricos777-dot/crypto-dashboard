@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 import { useQuery } from "@tanstack/react-query";
 import { listSatellites, listDrones, listMissions, getEdgeStatus, connectEdge, disconnectEdge } from "../../services/api/space-edge";
 import type { Satellite, Drone, Mission, EdgeStatus } from "../../services/api/space-edge";

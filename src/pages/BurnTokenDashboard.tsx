@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 import { TokenInfoCard } from '../components/burn/TokenInfoCard';
 import { MiningInterface } from '../components/burn/MiningInterface';
 import { TransactionHistory } from '../components/burn/TransactionHistory';

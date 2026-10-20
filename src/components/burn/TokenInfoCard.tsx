@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 import { formatCurrency, formatNumber } from '../../lib/utils';
 import { Coins, Network, Settings, Target, Infinity, FileText, ExternalLink } from 'lucide-react';
 

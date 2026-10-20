@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 import { cn } from '../../lib/utils';
 import { formatCurrency, formatNumber, formatPercent, getPnlColor, getPnlBgColor } from '../../lib/utils';
 import { TrendingUp, TrendingDown, X } from 'lucide-react';

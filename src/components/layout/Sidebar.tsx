@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 import { NavLink } from 'react-router-dom';
 import { X, LayoutDashboard, TrendingUp, Coins, Bot, Settings, Shield, BarChart3 } from 'lucide-react';
 import { cn } from '../../lib/utils';

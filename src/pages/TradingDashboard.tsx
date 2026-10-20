@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 import { useBotStatus, usePositions } from '../hooks/useApi';
 import { BalanceCard } from '../components/trading/BalanceCard';
 import { PositionCard } from '../components/trading/PositionCard';

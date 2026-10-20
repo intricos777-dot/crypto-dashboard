@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 import { cn } from '../../lib/utils';
 import { formatNumber, timeAgo } from '../../lib/utils';
 import { Hash, ArrowUpRight, ArrowDownRight, ExternalLink } from 'lucide-react';

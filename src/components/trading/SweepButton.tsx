@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 import { Button } from '../ui/Button';
 import { useSweepProfits } from '../../hooks/useApi';
 import { Loader2, Send, CheckCircle, AlertCircle } from 'lucide-react';

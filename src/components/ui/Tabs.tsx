@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 import { createContext, useContext, useState } from 'react';
 import type { ReactNode } from 'react';
 import { cn } from '../../lib/utils';

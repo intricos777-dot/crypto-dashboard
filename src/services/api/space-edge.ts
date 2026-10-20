@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 import axios from "axios";
 
 const BASE = import.meta.env.VITE_SPACE_EDGE_API || "http://localhost:8000";

@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 import { useState } from 'react';
 import { Moon, Sun, Bell, Search, Menu, LogOut, User, Settings, Wifi, AlertCircle, CheckCircle } from 'lucide-react';
 import { Button } from '../ui/Button';
