@@ -94,7 +94,7 @@ This project handles cryptocurrency operations. Security monitoring required:
 **System-level monitoring** (auditd):
 - Key files monitored: `passwd`, `shadow`, `sudoers`, `.gnupg`
 - Crypto directories: `src/lib/`, `src/components/burn/`, wallet paths
-- Script: `/home/sin/bin/attack-monitor.py`
+- Script: `/home/livings/bin/attack-monitor.py`
 - Documentation: `~/.hermes/skills/devops/auditd-security-monitoring/`
 
 **Application-level security**:
